@@ -3,6 +3,8 @@ Maneja coordenadas de dos dimensiones, ofreciendo diversas funcionalidades
 
 ---
 ### funcionalidades a implementar
-* Se requiere poder modificar las coordenadas
+* 
+* #### Métodos para modificar las coordenadas
+  Se requiere poder actualizar el conjunto de coordenadas iniciales.
 
 [Más información](../wiki/Generalidades)
