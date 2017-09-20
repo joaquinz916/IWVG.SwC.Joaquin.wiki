@@ -3,4 +3,5 @@ Almacena un identificador, el nombre y apellido, controlando el formato del mism
 
 ---
 ### funcionalidades a implementar
-* Almacenar su fecha de nacimiento con el siguiente formato yyyy-mm-dd
+* ### Método para almacenar fecha
+---Almacenar su fecha de nacimiento con el siguiente formato yyyy-mm-dd
