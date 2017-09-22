@@ -2,6 +2,7 @@
 Maneja fracciones matemáticas
 
 [Conceptos básicos](https://github.com/joaquin-z/IWVG.SwC.Joaquin/wiki/Conceptos-sobre-fracciones)
+
 ---
 ### funcionalidades a implementar
 
